@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+.clippy
+*.md
+!README.md
+.env*.local
+scripts
+agent-transcripts
+.cursor
